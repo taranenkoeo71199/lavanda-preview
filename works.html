@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наши работы — Лаванда</title><link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png?v=2">
+  <link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/logo-lavanda.jpg" alt="Логотип салона Лаванда"><span>Лаванда</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav"><a href="index.html#about">О нас</a><a href="index.html#services">Услуги</a><a href="works.html" aria-current="page">Наши работы</a><a href="index.html#contacts">Контакты</a><a class="nav-cta" href="booking.html">Оставить заявку</a></nav>
+  </header>
+  <main class="page-main">
+    <section class="page-intro"><p class="eyebrow">ПОРТФОЛИО</p><h1>Наши работы</h1><p>Иллюстрации услуг для демонстрации сайта.</p></section>
+    <div class="filters" aria-label="Фильтр работ">
+      <button class="filter-button active" aria-pressed="true" data-filter="all">Все работы</button>
+      <button class="filter-button" aria-pressed="false" data-filter="nails">Маникюр</button>
+      <button class="filter-button" aria-pressed="false" data-filter="lashes">Ресницы</button>
+      <button class="filter-button" aria-pressed="false" data-filter="hair">Волосы</button>
+    </div>
+    <section class="work-grid">
+      <figure class="work-card" data-category="nails"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример маникюра" aria-haspopup="dialog"><img src="images/gallery/manicure.webp" alt="Пример маникюра" loading="lazy" decoding="async"></button><figcaption>Маникюр</figcaption></figure>
+      <figure class="work-card" data-category="lashes"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример наращивания ресниц" aria-haspopup="dialog"><img src="images/gallery/lashes.webp" alt="Пример наращивания ресниц" loading="lazy" decoding="async"></button><figcaption>Наращивание ресниц<a class="text-link gallery-booking" href="booking.html?service=%D0%9D%D0%B0%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86" aria-label="Записаться на эту услугу · Наращивание ресниц">Записаться на эту услугу ↗</a></figcaption></figure>
+      <figure class="work-card" data-category="hair"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример окрашивания волос" aria-haspopup="dialog"><img src="images/gallery/hair-color.webp" alt="Пример окрашивания волос" loading="lazy" decoding="async"></button><figcaption>Окрашивание волос<a class="text-link gallery-booking" href="booking.html?service=%D0%9E%D0%BA%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B2%D0%BE%D0%BB%D0%BE%D1%81" aria-label="Записаться на эту услугу · Окрашивание волос">Записаться на эту услугу ↗</a></figcaption></figure>
+      <figure class="work-card" data-category="hair"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример женской стрижки" aria-haspopup="dialog"><img src="images/gallery/haircut.webp" alt="Пример женской стрижки" loading="lazy" decoding="async"></button><figcaption>Стрижка<a class="text-link gallery-booking" href="booking.html?service=%D0%A1%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D0%B0" aria-label="Записаться на эту услугу · Стрижка">Записаться на эту услугу ↗</a></figcaption></figure>
+      <figure class="work-card" data-category="nails"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример дизайна ногтей" aria-haspopup="dialog"><img src="images/gallery/nail-art.webp" alt="Пример дизайна ногтей" loading="lazy" decoding="async"></button><figcaption>Маникюр</figcaption></figure>
+      <figure class="work-card" data-category="hair"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример укладки волос" aria-haspopup="dialog"><img src="images/gallery/hair-care.webp" alt="Пример укладки волос" loading="lazy" decoding="async"></button><figcaption>Уход за волосами</figcaption></figure>
+    </section>
+    <dialog class="work-dialog" aria-label="Просмотр фотографии">
+      <button class="button button-light close-preview" type="button" autofocus>Закрыть</button>
+      <img alt="">
+      <p class="preview-caption"></p>
+    </dialog>
+    <div class="center-action"><a class="button button-primary" href="booking.html">Записаться онлайн</a></div>
+  </main>
+  <footer class="site-footer">
+    <section class="footer-contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Связаться для записи</h2>
+      <p class="contact-number">+7 928 882-51-11</p>
+      <div class="contact-actions">
+        <a href="tel:+79288825111">Позвонить</a>
+        <a href="https://max.ru/join/YkIDCjwjvylEsapW5S1DxjQWFwWJEYK9f1d9-ZZUaTw" target="_blank" rel="noopener">MAX</a>
+        <a href="https://wa.me/79288825111" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </section>
+    <div class="footer-brand"><img src="images/logo-lavanda.jpg" alt=""><strong>Лаванда</strong><span>Салон красоты</span></div>
+    <div><h3>Адрес</h3><p>Красная ул., 151А,<br>станица Отрадная, 352292<br>(этаж 2)</p><a href="https://yandex.ru/maps/?rtext=~%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D1%80%D0%B0%D0%B9%2C%20%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%9E%D1%82%D1%80%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F%2C%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20151%D0%90&amp;rtt=auto" target="_blank" rel="noopener">Как добраться ↗</a><p>08:00–20:00</p></div>
+    <div class="footer-bottom">© Лаванда · Салон красоты</div>
+  </footer>
+</body></html>
