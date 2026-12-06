@@ -14,20 +14,108 @@
     <nav class="main-nav"><a href="index.html#about">О нас</a><a href="index.html#services">Услуги</a><a href="works.html" aria-current="page">Наши работы</a><a href="index.html#contacts">Контакты</a><a class="nav-cta" href="booking.html">Оставить заявку</a></nav>
   </header>
   <main class="page-main">
-    <section class="page-intro"><p class="eyebrow">ПОРТФОЛИО</p><h1>Наши работы</h1><p>Иллюстрации услуг для демонстрации сайта.</p></section>
-    <div class="filters" aria-label="Фильтр работ">
+    <section class="page-intro"><h1>Наши работы</h1><p>Фото и видео работ мастеров «Лаванды».</p></section>
+    <div class="filters" role="group" aria-label="Фильтр работ">
       <button class="filter-button active" aria-pressed="true" data-filter="all">Все работы</button>
-      <button class="filter-button" aria-pressed="false" data-filter="nails">Маникюр</button>
-      <button class="filter-button" aria-pressed="false" data-filter="lashes">Ресницы</button>
+      <button class="filter-button" aria-pressed="false" data-filter="nails">Ногти</button>
+      <button class="filter-button" aria-pressed="false" data-filter="lashes">Ресницы и макияж</button>
       <button class="filter-button" aria-pressed="false" data-filter="hair">Волосы</button>
+      <button class="filter-button" aria-pressed="false" data-filter="video">Видео</button>
     </div>
-    <section class="work-grid">
-      <figure class="work-card" data-category="nails"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример маникюра" aria-haspopup="dialog"><img src="images/gallery/manicure.webp" alt="Пример маникюра" loading="lazy" decoding="async"></button><figcaption>Маникюр</figcaption></figure>
-      <figure class="work-card" data-category="lashes"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример наращивания ресниц" aria-haspopup="dialog"><img src="images/gallery/lashes.webp" alt="Пример наращивания ресниц" loading="lazy" decoding="async"></button><figcaption>Наращивание ресниц<a class="text-link gallery-booking" href="booking.html?service=%D0%9D%D0%B0%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86" aria-label="Записаться на эту услугу · Наращивание ресниц">Записаться на эту услугу ↗</a></figcaption></figure>
-      <figure class="work-card" data-category="hair"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример окрашивания волос" aria-haspopup="dialog"><img src="images/gallery/hair-color.webp" alt="Пример окрашивания волос" loading="lazy" decoding="async"></button><figcaption>Окрашивание волос<a class="text-link gallery-booking" href="booking.html?service=%D0%9E%D0%BA%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B2%D0%BE%D0%BB%D0%BE%D1%81" aria-label="Записаться на эту услугу · Окрашивание волос">Записаться на эту услугу ↗</a></figcaption></figure>
-      <figure class="work-card" data-category="hair"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример женской стрижки" aria-haspopup="dialog"><img src="images/gallery/haircut.webp" alt="Пример женской стрижки" loading="lazy" decoding="async"></button><figcaption>Стрижка<a class="text-link gallery-booking" href="booking.html?service=%D0%A1%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D0%B0" aria-label="Записаться на эту услугу · Стрижка">Записаться на эту услугу ↗</a></figcaption></figure>
-      <figure class="work-card" data-category="nails"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример дизайна ногтей" aria-haspopup="dialog"><img src="images/gallery/nail-art.webp" alt="Пример дизайна ногтей" loading="lazy" decoding="async"></button><figcaption>Маникюр</figcaption></figure>
-      <figure class="work-card" data-category="hair"><button type="button" class="work-preview" aria-label="Увеличить фото · Пример укладки волос" aria-haspopup="dialog"><img src="images/gallery/hair-care.webp" alt="Пример укладки волос" loading="lazy" decoding="async"></button><figcaption>Уход за волосами</figcaption></figure>
+    <section class="work-grid" aria-label="Фото и видео работ">
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Маникюр с лавандовым покрытием" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-01.webp" alt="Короткие ногти с однотонным лавандовым покрытием" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Маникюр с лавандовым покрытием</figcaption>
+      </figure>
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Французский маникюр" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-02.webp" alt="Френч с белыми кончиками на коротких ногтях" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Французский маникюр</figcaption>
+      </figure>
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Маникюр с коралловыми деталями" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-03.webp" alt="Коллаж с коралловыми акцентами на ногтях" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Маникюр с коралловыми деталями</figcaption>
+      </figure>
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Маникюр в серо-лиловых тонах" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-04.webp" alt="Глянцевое серо-лиловое покрытие на коротких ногтях" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Маникюр в серо-лиловых тонах</figcaption>
+      </figure>
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Белый маникюр с рисунком" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-05.webp" alt="Белые ногти с рисунком на фоне красного яблока" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Белый маникюр с рисунком</figcaption>
+      </figure>
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Розовый маникюр с декором" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-06.webp" alt="Длинные розовые ногти с объёмным декором" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Розовый маникюр с декором</figcaption>
+      </figure>
+      <figure class="work-card" data-category="nails">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Маникюр с нюдовым покрытием" aria-haspopup="dialog">
+          <img src="images/portfolio/nails-07.webp" alt="Короткие ногти с глянцевым нюдовым покрытием" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Маникюр с нюдовым покрытием</figcaption>
+      </figure>
+      <figure class="work-card" data-category="lashes">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Ресницы крупным планом" aria-haspopup="dialog">
+          <img src="images/portfolio/lashes-makeup-01.webp" alt="Вид сбоку на верхние ресницы" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Ресницы крупным планом</figcaption>
+      </figure>
+      <figure class="work-card" data-category="lashes">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Ресницы до и после" aria-haspopup="dialog">
+          <img src="images/portfolio/lashes-makeup-02.webp" alt="Коллаж с ресницами до и после процедуры" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Ресницы до и после</figcaption>
+      </figure>
+      <figure class="work-card" data-category="lashes">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Ресницы после процедуры" aria-haspopup="dialog">
+          <img src="images/portfolio/lashes-makeup-03.webp" alt="Результат процедуры на ресницах, вид сбоку" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Ресницы после процедуры</figcaption>
+      </figure>
+      <figure class="work-card" data-category="lashes">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Макияж в естественных тонах" aria-haspopup="dialog">
+          <img src="images/portfolio/lashes-makeup-04.webp" alt="Макияж с мягким оттенком губ и оформленными бровями" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Макияж в естественных тонах</figcaption>
+      </figure>
+      <figure class="work-card" data-category="hair">
+        <button type="button" class="work-preview" aria-label="Увеличить фото · Длинные прямые волосы" aria-haspopup="dialog">
+          <img src="images/portfolio/hair-01.webp" alt="Длинные каштановые волосы с ровным срезом, вид со спины" loading="lazy" decoding="async">
+        </button>
+        <figcaption>Длинные прямые волосы</figcaption>
+      </figure>
+      <figure class="work-card" data-category="hair" data-media="video">
+        <video controls playsinline preload="none" poster="images/portfolio/video-01-poster.webp" aria-label="Светлые волосы в движении">
+          <source src="images/portfolio/videos/video-01.mp4" type="video/mp4">
+          <a href="images/portfolio/videos/video-01.mp4">Открыть видео MP4</a>
+        </video>
+        <figcaption>Светлые волосы в движении</figcaption>
+      </figure>
+      <figure class="work-card" data-category="hair" data-media="video">
+        <video controls playsinline preload="none" poster="images/portfolio/video-02-poster.webp" aria-label="Блеск светлых волос">
+          <source src="images/portfolio/videos/video-02.mp4" type="video/mp4">
+          <a href="images/portfolio/videos/video-02.mp4">Открыть видео MP4</a>
+        </video>
+        <figcaption>Блеск светлых волос</figcaption>
+      </figure>
+      <figure class="work-card" data-category="hair" data-media="video">
+        <video controls playsinline preload="none" poster="images/portfolio/video-03-poster.webp" aria-label="Длинные волосы в салоне">
+          <source src="images/portfolio/videos/video-03.mp4" type="video/mp4">
+          <a href="images/portfolio/videos/video-03.mp4">Открыть видео MP4</a>
+        </video>
+        <figcaption>Длинные волосы в салоне</figcaption>
+      </figure>
     </section>
     <dialog class="work-dialog" aria-label="Просмотр фотографии">
       <button class="button button-light close-preview" type="button" autofocus>Закрыть</button>
